@@ -23,7 +23,7 @@ with open("sorted.txt", "w", encoding="utf-8") as outfile:
         outfile.write(line + "\n")
 
 if os.path.isfile("sorted.txt"):
-    print("\\nFile containing sorted content sorted.txt created successfully")
+    print("\nFile containing sorted content sorted.txt created successfully")
     print("sorted.txt contains", len(lineList), "lines")
     print("Contents of sorted.txt")
     print("=" * 65)
