@@ -20,7 +20,7 @@ lineList.sort()
 
 with open("sorted.txt", "w", encoding="utf-8") as outfile:
     for line in lineList:
-        outfile.write(line + "\\n")
+        outfile.write(line + "\n")
 
 if os.path.isfile("sorted.txt"):
     print("\\nFile containing sorted content sorted.txt created successfully")
